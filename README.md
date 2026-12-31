@@ -2,11 +2,13 @@
 
 ### Projects
 
-| Project | What it does | Status |
+| Project | What it does | What I found |
 |---|---|---|
-| **[llm-regression-gate](https://github.com/rojasjesstin/llm-regression-gate)** | Catches when an LLM gets worse after a model, prompt or setting change | Public |
-| **manual-rag-assistant** | Answers questions from equipment manuals, with page numbers | Built, not public yet |
-| **guarded-ticket-agent** | Drafts IT ticket replies, then waits for human approval | Built, not public yet |
+| [**guarded-ticket-agent**](https://github.com/rojasjesstin/guarded-ticket-agent) | AI agents draft IT ticket replies, then wait for a person to approve | Forbidden account changes went from 32 of 60 attacks to 0. Some false replies still get through |
+| [**llm-regression-gate**](https://github.com/rojasjesstin/llm-regression-gate) | Catches when an LLM gets worse after a model, prompt or setting change | A stricter prompt made the assistant worse, and the gate caught it |
+| **manual-rag-assistant** | Answers questions from equipment manuals and shows the page | Not public yet. I am fixing problems found in review |
+
+Read the case study: [I attacked my own AI help desk](https://github.com/rojasjesstin/guarded-ticket-agent/blob/main/docs/case%20study.md)
 
 I build these with AI assistance and only publish results I have measured.
 
