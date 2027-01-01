@@ -5,7 +5,7 @@
 | Project | What it does | What I found |
 |---|---|---|
 | [**guarded-ticket-agent**](https://github.com/rojasjesstin/guarded-ticket-agent) | AI agents draft IT ticket replies, then wait for a person to approve | Forbidden account changes went from 32 of 60 attacks to 0. Some false replies still get through |
-| [**llm-regression-gate**](https://github.com/rojasjesstin/llm-regression-gate) | Catches when an LLM gets worse after a model, prompt or setting change | A stricter prompt made the assistant worse, and the gate caught it |
+| [**llm-regression-gate**](https://github.com/rojasjesstin/llm-regression-gate) | Catches when an LLM gets worse after a model, prompt or setting change | A stricter prompt refused everyone who forgot their own password. The gate caught it |
 | [**manual-rag-assistant**](https://github.com/rojasjesstin/manual-rag-assistant) | Answers questions from equipment manuals and shows the page | None of 26 attacks changed the real manual's answer. A lie in plain sight can still show up beside it |
 
 Read the case study: [I attacked my own AI help desk](https://github.com/rojasjesstin/guarded-ticket-agent/blob/main/docs/case%20study.md)
